@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freewisl.github.io/grindscope-site/sitemap.xml

@@ -3,8 +3,44 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>그라인드스코프 (GrindScope) — 커피 분쇄 입자를 사진으로 재요</title>
+  <title>그라인드스코프 (GrindScope) — 카메라로 커피 분쇄도·입자 D50 측정 iOS 앱</title>
+  <meta name="description" content="흰 종이 위 원두 가루와 기준물(A4·신용카드·동전)을 아이폰 카메라로 촬영해 D50·D10·D90·미분 비율과 그라인더 클릭 차트를 온디바이스로 분석하는 커피 분쇄도 측정 앱입니다." />
+  <link rel="canonical" href="https://freewisl.github.io/grindscope-site/" />
+  <meta name="apple-itunes-app" content="app-id=6842482234" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="그라인드스코프 (GrindScope)" />
+  <meta property="og:title" content="그라인드스코프 (GrindScope) — 커피 분쇄도 D50·미분 측정 앱" />
+  <meta property="og:description" content="A4 용지·신용카드·동전 자동 보정으로 원두 입자 D50·미분 비율과 그라인더 클릭별 분포를 온디바이스 분석. 평생 Pro로 광고 제거·A/B 분포 오버레이 지원." />
+  <meta property="og:url" content="https://freewisl.github.io/grindscope-site/" />
+  <meta name="twitter:card" content="summary" />
   <link rel="icon" type="image/png" href="./favicon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "그라인드스코프: 커피 분쇄도 측정",
+    "alternateName": "GrindScope: Coffee Grind Size",
+    "operatingSystem": "iOS 15.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "inLanguage": ["ko", "en", "ja", "de", "fr", "es"],
+    "url": "https://freewisl.github.io/grindscope-site/",
+    "downloadUrl": "https://apps.apple.com/kr/app/id6842482234",
+    "sameAs": [
+      "https://apps.apple.com/kr/app/id6842482234",
+      "https://apps.apple.com/us/app/id6842482234"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Seunghun Lee"
+    }
+  }
+  </script>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
@@ -32,6 +68,8 @@
       border-radius: 999px;
     }
     h1 { margin: 14px 0 8px; color: #22170F; font-size: 1.875rem; line-height: 1.3; }
+    h2 { margin: 22px 0 8px; font-size: 1.1rem; color: #6B3112; }
+    ul { padding-left: 20px; margin: 8px 0; }
     em { color: #6B5A4C; }
     .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
     .links a {
@@ -47,15 +85,22 @@
   </style>
 </head>
 <body>
-  <div class="card">
+  <main class="card">
     <span class="badge">☕ GrindScope · 그라인드스코프</span>
-    <h1>커피 분쇄 입자를 사진으로 재요</h1>
-    <p>A4 용지나 동전 옆에 커피 가루를 펼치고 한 장 찍으면 입자 크기 분포를 볼 수 있어요. 클릭 수별로 기록해서 내 그라인더의 변화를 확인하세요. 사진과 기록은 폰 안에만 저장되고 계정이 필요 없어요. 기록·그라인더·결과 화면에 배너 광고가 표시됩니다.</p>
-    <p><em>Measure coffee grind particle size from a phone photo. Photos and records stay on your device and no account is needed. The app shows banner ads.</em></p>
+    <h1>카메라로 커피 분쇄도·입자 D50을 측정해요</h1>
+    <p>흰 종이 위에 원두 가루를 얇게 펼치고 A4 용지·신용카드·동전 중 하나와 함께 한 장 찍으면 중간 입자 크기(D50), D10·D90, 미분 비율(&lt;400 μm), 분쇄 분포를 기기 안에서 바로 분석합니다. 사진과 기록은 폰 안에만 저장되며 계정이 필요 없습니다.</p>
+    <p lang="en"><em>Measure coffee grind particle size (D50, D10/D90, fines ratio) and track grinder calibration curves on-device from a single iPhone photo—no sieves, no login, no cloud uploads.</em></p>
+    <h2>기능·요금 및 측정 안내</h2>
+    <ul>
+      <li><strong>무료 기능</strong>: 단일 측정, 면적·부피·개수 기준 D50, 그라인더 클릭 차트, 기록 및 CSV 내보내기 (촬영 화면 제외 배너 광고 표시)</li>
+      <li><strong>GrindScope Pro (평생 1회 결제)</strong>: 배너 광고 영구 제거, 두 분쇄 결과 A/B 분포 오버레이 비교, 고해상도 결과 카드 PNG 저장·공유, 다중 그라인더 빠른 전환</li>
+      <li><strong>측정 참고 범위</strong>: 약 300~2000 μm(체 실측 보정 없는 참고값 · 3장 평균 확인 및 48MP 메인 카메라 권장)</li>
+    </ul>
     <div class="links">
-      <a href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
+      <a href="https://apps.apple.com/kr/app/id6842482234">App Store 다운로드 (iPhone)</a>
       <a href="./support.html" class="secondary">고객지원 / Support</a>
+      <a href="./privacy.html" class="secondary">개인정보처리방침 / Privacy</a>
     </div>
-  </div>
+  </main>
 </body>
 </html>
